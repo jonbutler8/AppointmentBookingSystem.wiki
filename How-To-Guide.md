@@ -4,10 +4,9 @@ Appointment Booking System
 
 ## Installation and running
   Follow these steps in order to run the program:
-  - Clone the `develop` branch locally (not needed if code was downloaded in submission zip)
-  - Navigate to the root of the directory (`repository` folder in the submission zip)
+  - Clone the `develop` branch locally
+  - Navigate to the root of the directory 
   - Using the current folder on the command line, run the command `./gradlew run` on Mac/Linux or `gradlew.bat run` on windows
- - Or, to run from the .jar build and run the command `java -jar SEPT-2017.jar`
 
 
 ## Building
